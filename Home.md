@@ -1,0 +1,3 @@
+Welcome to the RiiMC wiki!
+
+WiiMC is the most popular media player for Wii. It is currently capable of playing video in many different formats such as h.264 MP4s and DivX/XviD AVIs, along with audio in a variety of containers. It is powered by the libwiigui GUI used in other popular homebrew programs and uses codecs from ffmpeg. However development died a few years ago and RiiMC is a new, active fork of WiiMC.
